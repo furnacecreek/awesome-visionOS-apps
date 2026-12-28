@@ -82,6 +82,7 @@ We are accepting PRs for additional apps designed for visionOS that are shipping
 - [Chronicling](https://chroniclingapp.com/2024/01/apple-vision-pro-launch-ready/) - A flexible and lightweight life logging app to track anything that matters to you.
 - [Fantastical](https://flexibits.com/blog/2023/08/sneaking-a-peek-at-fantastical-on-apple-vision-pro/) - Powerful calendar and reminders app with natural language parsing and a lot more.
 - [Great White(board)](https://www.swankyshark.com/great-white-board.html) - An intentionally uncomplicated whiteboard that you take with you.
+- [Markitown](https://markitown.app/en/) - Read and edit Markdown files in separate visionOS windows, with support for tables, Mermaid diagrams and LaTeX formulas.
 - [OmniPlan](https://www.omnigroup.com/blog/omniplan-coming-to-apple-vision-pro) - Project management software for professionals.
 - [SearchHere](https://apps.apple.com/us/app/searchhere/id6478420146) - Set and organize multiple web browsers with simple windows. 
 - [Subjects](https://eyen.fr/subjects/) — Student planner to track timetables, homework, and grades.
