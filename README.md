@@ -85,6 +85,7 @@ We are accepting PRs for additional apps designed for visionOS that are shipping
 - [Great White(board)](https://www.swankyshark.com/great-white-board.html) - An intentionally uncomplicated whiteboard that you take with you.
 - [Markitown](https://markitown.app/en/) - Read and edit Markdown files in separate visionOS windows, with support for tables, Mermaid diagrams and LaTeX formulas.
 - [OmniPlan](https://www.omnigroup.com/blog/omniplan-coming-to-apple-vision-pro) - Project management software for professionals.
+- [Remio](https://apps.apple.com/app/apple-store/id6759306575?pt=88688802&ct=gh-visionos-apps&mt=8) - Control your Mac or PC from a window in Apple Vision Pro.
 - [SearchHere](https://apps.apple.com/us/app/searchhere/id6478420146) - Set and organize multiple web browsers with simple windows. 
 - [Subjects](https://eyen.fr/subjects/) — Student planner to track timetables, homework, and grades.
 - [TLDR AI](https://apps.apple.com/us/app/tldr-ai/id6449050657) — Use AI to get the TLDR of any webpage in just 2 clicks + breaks through news site paywalls!
